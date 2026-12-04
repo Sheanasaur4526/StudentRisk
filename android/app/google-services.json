@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "924459173756",
+    "project_id": "studentrisk-ai",
+    "storage_bucket": "studentrisk-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:924459173756:android:1ad44a90127c0d5c3886f9",
+        "android_client_info": {
+          "package_name": "com.example.student_risk_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFRStEHxk9cz-aLOsibEH1lK6M5vnXDz0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
